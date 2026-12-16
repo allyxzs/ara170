@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360">
+<rect width="760" height="360" rx="24" fill="#050b18"/>
+<text x="36" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#e0f2fe">ARA 170 · Liderança Essencial</text>
+<text x="36" y="80" font-family="sans-serif" font-size="15" fill="#7dd3fc">demo 2026-12-16 · feedback, delegação e confiança (0–100)</text>
+<text x="36" y="140" font-family="sans-serif" font-size="16" fill="#cbd5e1">Feedback SBI</text>
+<rect x="200" y="120" width="460" height="26" rx="13" fill="#12233d"/>
+<rect x="200" y="120" width="460" height="26" rx="13" fill="#38bdf8"/>
+<text x="676" y="141" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f0f9ff">100</text>
+<text x="36" y="196" font-family="sans-serif" font-size="16" fill="#cbd5e1">Delegação</text>
+<rect x="200" y="176" width="460" height="26" rx="13" fill="#12233d"/>
+<rect x="200" y="176" width="289" height="26" rx="13" fill="#818cf8"/>
+<text x="676" y="197" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f0f9ff">63</text>
+<text x="36" y="252" font-family="sans-serif" font-size="16" fill="#cbd5e1">Confiança</text>
+<rect x="200" y="232" width="460" height="26" rx="13" fill="#12233d"/>
+<rect x="200" y="232" width="368" height="26" rx="13" fill="#2dd4bf"/>
+<text x="676" y="253" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f0f9ff">80</text>
+<text x="36" y="308" font-family="sans-serif" font-size="16" fill="#cbd5e1">Nota geral</text>
+<rect x="200" y="288" width="460" height="26" rx="13" fill="#12233d"/>
+<rect x="200" y="288" width="372" height="26" rx="13" fill="#e0f2fe"/>
+<text x="676" y="309" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f0f9ff">81</text>
+</svg>
